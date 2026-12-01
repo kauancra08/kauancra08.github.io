@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kauan Gonçalves Costa | Desenvolvedor Java Backend &amp; Full-Stack</title>
+  <meta name="description" content="Portfólio de Kauan Gonçalves Costa — Desenvolvedor Java Backend e Full-Stack (Spring Boot, PostgreSQL, Docker, Flutter). Conheça o Dryvo e outros projetos." />
+  <meta property="og:title" content="Kauan Gonçalves Costa | Portfólio Backend &amp; Full-Stack" />
+  <meta property="og:description" content="Desenvolvedor Java Backend &amp; Full-Stack. Projeto em destaque: Dryvo — plataforma para gestão de orçamentos, obras e finanças no setor de Drywall." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://kauancra08.github.io/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="#top" aria-label="Início">
+        <span class="brand-badge">KG</span>
+        <span class="brand-name">Kauan Costa</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Navegação principal">
+        <a href="#dryvo">Dryvo</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#stack">Stack</a>
+        <a href="#trajetoria">Trajetória</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Alternar tema claro/escuro" title="Alternar tema">
+          <span id="themeIcon">☀️</span>
+        </button>
+        <button class="icon-btn mobile-menu-btn" id="menuToggle" type="button" aria-label="Abrir menu" aria-expanded="false">
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="status-pill">
+            <span class="status-dot"></span>
+            Disponível para oportunidades Java Backend &amp; Full-Stack
+          </div>
+          <h1>
+            Construindo APIs robustas e sistemas reais de ponta a ponta.
+          </h1>
+          <p class="hero-subtitle">
+            Olá, sou <strong>Kauan Gonçalves Costa</strong> — formado em Análise e Desenvolvimento de Sistemas, focado em <strong>Java, Spring Boot, PostgreSQL</strong> e integração mobile com <strong>Flutter</strong>.
+          </p>
+
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#dryvo">Explorar Projeto Dryvo</a>
+            <a class="btn btn-secondary" href="https://github.com/kauancra08/Dryvo" target="_blank" rel="noopener noreferrer">
+              Ver Código no GitHub ↗
+            </a>
+            <a class="btn btn-ghost" href="https://www.linkedin.com/in/kauan-gon%C3%A7alves-585370233" target="_blank" rel="noopener noreferrer">
+              LinkedIn ↗
+            </a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric-item">
+              <strong>Java 21 + Spring 4</strong>
+              <span>APIs REST &amp; Segurança JWT</span>
+            </div>
+            <div class="metric-item">
+              <strong>PostgreSQL + Flyway</strong>
+              <span>Migrations &amp; Modelagem Relacional</span>
+            </div>
+            <div class="metric-item">
+              <strong>Flutter + Docker</strong>
+              <span>Entrega Full-Stack &amp; Cloud</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Resumo rápido de perfil">
+          <div class="code-window">
+            <div class="code-header">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+              <span class="code-title">DeveloperProfile.java</span>
+            </div>
+            <pre><code><span class="kw">record</span> <span class="type">Developer</span>(
+  <span class="type">String</span> name,
+  <span class="type">String</span> location,
+  <span class="type">String</span> focus,
+  <span class="type">List</span>&lt;<span class="type">String</span>&gt; coreStack,
+  <span class="type">String</span> flagshipProject
+) {}
+
+<span class="kw">var</span> kauan = <span class="kw">new</span> <span class="type">Developer</span>(
+  <span class="str">"Kauan Gonçalves Costa"</span>,
+  <span class="str">"Niterói, RJ — Brasil"</span>,
+  <span class="str">"Java Backend &amp; Full-Stack"</span>,
+  <span class="type">List</span>.of(<span class="str">"Spring Boot"</span>, <span class="str">"PostgreSQL"</span>, <span class="str">"Docker"</span>, <span class="str">"Flutter"</span>),
+  <span class="str">"Dryvo (SaaS Drywall)"</span>
+);</code></pre>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- FLAGSHIP PROJECT: DRYVO -->
+    <section id="dryvo" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Projeto Principal em Destaque</span>
+          <h2>Dryvo — Gestão Inteligente para Obras de Drywall</h2>
+          <p class="section-desc">
+            Plataforma full-stack (API REST + aplicativo mobile Flutter) que automatiza o ciclo comercial e financeiro de profissionais e empresas de drywall: clientes, catálogo de materiais, orçamentos em PDF, compartilhamento via WhatsApp e apuração de lucro líquido mensal.
+          </p>
+        </div>
+
+        <div class="spotlight-card">
+          <div class="spotlight-top">
+            <div class="spotlight-brand">
+              <div class="dryvo-logo">D</div>
+              <div>
+                <h3>Dryvo Full-Stack Monorepo</h3>
+                <p>Java 21 • Spring Boot 4.1.1 • PostgreSQL 17 • Flyway • Apache PDFBox • Flutter</p>
+              </div>
+            </div>
+            <div class="spotlight-actions">
+              <a class="btn btn-primary btn-sm" href="https://github.com/kauancra08/Dryvo" target="_blank" rel="noopener noreferrer">
+                Repositório GitHub ↗
+              </a>
+              <a class="btn btn-secondary btn-sm" href="https://github.com/kauancra08/Dryvo/blob/main/README.md" target="_blank" rel="noopener noreferrer">
+                Documentação Técnica ↗
+              </a>
+            </div>
+          </div>
+
+          <div class="tabs" role="tablist" aria-label="Detalhes do projeto Dryvo">
+            <button class="tab-btn active" type="button" role="tab" aria-selected="true" data-tab="overview">
+              Visão Geral &amp; Arquitetura
+            </button>
+            <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab="engineering">
+              Destaques de Engenharia
+            </button>
+            <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab="endpoints">
+              Endpoints da API
+            </button>
+          </div>
+
+          <div class="tab-panel active" id="tab-overview" role="tabpanel">
+            <div class="two-col">
+              <div>
+                <h4>O problema que resolve</h4>
+                <p>
+                  Profissionais de drywall costumam montar orçamentos manualmente e perdem visibilidade sobre margem real após custos de material, mão de obra e despesas operacionais. O <strong>Dryvo</strong> centraliza esse fluxo em um app Flutter integrado a uma API segura em Spring Boot.
+                </p>
+                <ul class="check-list">
+                  <li><strong>Orçamentos Dinâmicos:</strong> cálculo reativo de materiais, mão de obra, descontos e transições de status (<code>DRAFT</code> a <code>COMPLETED</code>).</li>
+                  <li><strong>PDF Corporativo &amp; WhatsApp:</strong> geração multi-página via <code>QuotePdfService</code> (Apache PDFBox 3.0.8) pronta para envio ao cliente.</li>
+                  <li><strong>Inteligência Financeira:</strong> painel mensal com faturamento bruto, custos totais, despesas operacionais e lucro líquido real.</li>
+                  <li><strong>Histórico por Cliente:</strong> consolidação automática de valores orçados, aprovados, pendentes e recusados.</li>
+                </ul>
+              </div>
+              <div class="arch-box">
+                <h4>Fluxo de Arquitetura</h4>
+                <div class="arch-flow">
+                  <div class="arch-node">
+                    <strong>dryvo-app (Flutter)</strong>
+                    <span>Design System próprio (DryvoColors), troca segura de conta e consumo REST</span>
+                  </div>
+                  <div class="arch-arrow">↓ HTTPS + Bearer JWT</div>
+                  <div class="arch-node">
+                    <strong>Spring Security (Stateless)</strong>
+                    <span>OAuth2 Resource Server JWT + BCrypt + CORS</span>
+                  </div>
+                  <div class="arch-arrow">↓</div>
+                  <div class="arch-node">
+                    <strong>dryvo-api (Spring Boot 4.1.1)</strong>
+                    <span>Auth, Users, Clients, Materials, Quotes, Finance &amp; PDFBox</span>
+                  </div>
+                  <div class="arch-arrow">↓ Spring Data JPA + Flyway (V1–V10)</div>
+                  <div class="arch-node">
+                    <strong>PostgreSQL 17</strong>
+                    <span>Docker local (dev) &amp; Render + Supabase (prod)</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-panel" id="tab-engineering" role="tabpanel">
+            <div class="feature-grid">
+              <article class="feature-item">
+                <h4>Isolamento Multi-Tenant (<code>OwnedEntity</code>)</h4>
+                <p>Todas as entidades de domínio herdam de <code>OwnedEntity</code> com chave estrangeira obrigatória <code>owner_id</code>, garantindo isolamento estrito dos dados por usuário/empresa.</p>
+              </article>
+              <article class="feature-item">
+                <h4>Unicidade de E-mail em 3 Camadas</h4>
+                <p>Normalização no Flutter, <code>DuplicateEmailException</code> (<code>409 Conflict</code>) + tratamento global de <code>DataIntegrityViolationException</code> no Spring Boot e índice único funcional <code>lower(trim(email))</code> no PostgreSQL (migrations <code>V2</code> e <code>V10</code>).</p>
+              </article>
+              <article class="feature-item">
+                <h4>Qualidade &amp; Testes Automatizados</h4>
+                <p>Testes unitários em Java (JUnit 5 + Mockito) cobrindo autenticação, perfil, cálculos de orçamento, geração de PDF (magic bytes <code>%PDF</code>) e cálculos financeiros, além de análise estática e teste de widget no Flutter.</p>
+              </article>
+              <article class="feature-item">
+                <h4>Pronto para Produção</h4>
+                <p>Containerizado com <code>Dockerfile</code> multi-stage (Maven + Eclipse Temurin 21 JRE Alpine), <code>docker-compose.yml</code> local, OpenAPI/Swagger UI e configuração externalizada via variáveis de ambiente.</p>
+              </article>
+            </div>
+          </div>
+
+          <div class="tab-panel" id="tab-endpoints" role="tabpanel">
+            <div class="table-wrap">
+              <table class="api-table">
+                <thead>
+                  <tr>
+                    <th>Módulo</th>
+                    <th>Rotas Principais</th>
+                    <th>Autenticação</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Health &amp; Auth</strong></td>
+                    <td><code>GET /health</code>, <code>POST /auth/register</code>, <code>POST /auth/login</code></td>
+                    <td>Público</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Usuários</strong></td>
+                    <td><code>GET /users/me</code>, <code>PUT /users/me</code></td>
+                    <td>JWT Bearer</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Clientes</strong></td>
+                    <td><code>GET /clients</code>, <code>POST /clients</code>, <code>PUT/DELETE /clients/{id}</code>, <code>GET /clients/{id}/history</code></td>
+                    <td>JWT Bearer</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Materiais</strong></td>
+                    <td><code>GET /materials</code>, <code>POST /materials</code>, <code>PUT/DELETE /materials/{id}</code></td>
+                    <td>JWT Bearer</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Orçamentos &amp; PDF</strong></td>
+                    <td><code>GET/POST /quotes</code>, <code>GET/PUT/DELETE /quotes/{id}</code>, <code>PUT /quotes/{id}/status</code>, <code>GET /quotes/{id}/pdf</code></td>
+                    <td>JWT Bearer</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Financeiro</strong></td>
+                    <td><code>GET /finance/summary</code>, <code>GET /finance/history</code>, <code>GET/POST /finance/expenses</code>, <code>PUT/DELETE /finance/expenses/{id}</code></td>
+                    <td>JWT Bearer</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OTHER PROJECTS -->
+    <section id="projetos" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Mais Repositórios</span>
+          <h2>Outros Projetos no GitHub</h2>
+          <p class="section-desc">
+            Projetos backend desenvolvidos com foco em arquitetura limpa, padrões de projeto e integração de IA.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-tag">Java • Spring AI • Clean Architecture</div>
+            <h3>Projeto Spring AI</h3>
+            <p>
+              Assistente financeiro inteligente capaz de processar comandos de voz e texto usando <strong>Spring AI</strong>, <strong>Whisper</strong> (STT), <strong>GPT-4o-mini</strong> com <em>Tool Calling</em> determinístico, JPA e retorno falado (TTS).
+            </p>
+            <div class="project-footer">
+              <span>JUnit 5 • Mockito • REST API</span>
+              <a href="https://github.com/kauancra08/projeto-spring-ai" target="_blank" rel="noopener noreferrer">Ver código ↗</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-tag">Java • Design Patterns</div>
+            <h3>Sistema de Orçamentos (Projeto Itaú)</h3>
+            <p>
+              Sistema desenvolvido em <strong>Java</strong> aplicando princípios SOLID e padrões de projeto clássicos (<em>Design Patterns</em>) para modelagem flexível de regras de negócio e cálculos de orçamentos.
+            </p>
+            <div class="project-footer">
+              <span>Java • OOP • Design Patterns</span>
+              <a href="https://github.com/kauancra08/projeto-itau" target="_blank" rel="noopener noreferrer">Ver código ↗</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- STACK -->
+    <section id="stack" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Competências Técnicas</span>
+          <h2>Stack &amp; Ferramentas</h2>
+        </div>
+
+        <div class="stack-grid">
+          <div class="stack-card">
+            <h3>Backend</h3>
+            <div class="pill-group">
+              <span>Java 21</span>
+              <span>Spring Boot</span>
+              <span>Spring Security (JWT)</span>
+              <span>Spring Data JPA</span>
+              <span>Hibernate</span>
+              <span>Spring AI</span>
+              <span>Apache PDFBox</span>
+              <span>OpenAPI / Swagger</span>
+            </div>
+          </div>
+
+          <div class="stack-card">
+            <h3>Banco de Dados</h3>
+            <div class="pill-group">
+              <span>PostgreSQL</span>
+              <span>Flyway Migrations</span>
+              <span>MySQL</span>
+              <span>MongoDB</span>
+              <span>Modelagem Relacional</span>
+              <span>SQL</span>
+            </div>
+          </div>
+
+          <div class="stack-card">
+            <h3>Mobile &amp; DevOps</h3>
+            <div class="pill-group">
+              <span>Flutter</span>
+              <span>Dart</span>
+              <span>Docker</span>
+              <span>Docker Compose</span>
+              <span>Git &amp; GitHub</span>
+              <span>Maven</span>
+              <span>Gradle</span>
+            </div>
+          </div>
+
+          <div class="stack-card">
+            <h3>Qualidade &amp; Arquitetura</h3>
+            <div class="pill-group">
+              <span>JUnit 5</span>
+              <span>Mockito</span>
+              <span>AssertJ</span>
+              <span>MockMvc</span>
+              <span>Clean Architecture</span>
+              <span>SOLID</span>
+              <span>Design Patterns</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TIMELINE -->
+    <section id="trajetoria" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Formação &amp; Experiência</span>
+          <h2>Trajetória Profissional</h2>
+        </div>
+
+        <div class="timeline-grid">
+          <article class="timeline-card">
+            <span class="timeline-date">Formação Acadêmica • Concluído</span>
+            <h3>Tecnólogo em Análise e Desenvolvimento de Sistemas</h3>
+            <p class="timeline-org">Estácio — Brasil</p>
+            <p>Base sólida em engenharia de software, banco de dados, programação orientada a objetos, redes e desenvolvimento de sistemas.</p>
+          </article>
+
+          <article class="timeline-card">
+            <span class="timeline-date">Ago 2025 – Ago 2026</span>
+            <h3>Mensageiro / Almoxarifado — Operações</h3>
+            <p class="timeline-org">Rede D'Or São Luiz — Rio de Janeiro, RJ</p>
+            <p>Controle rigoroso de cadastro, conferência e rastreabilidade de materiais cirúrgicos em sistema, garantindo precisão e fluxo entre unidades hospitalares.</p>
+          </article>
+
+          <article class="timeline-card">
+            <span class="timeline-date">Fev 2023 – Dez 2023</span>
+            <h3>Aspirante a Oficial</h3>
+            <p class="timeline-org">Exército Brasileiro — Brasil</p>
+            <p>Liderança e comando de pelotão, planejamento sob pressão, disciplina operacional e coordenação de equipes.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contato" class="section">
+      <div class="container">
+        <div class="contact-box">
+          <div>
+            <span class="eyebrow">Vamos Conversar</span>
+            <h2>Interessado no meu trabalho?</h2>
+            <p>
+              Estou aberto a oportunidades como Desenvolvedor Java Backend ou Full-Stack Júnior/Pleno. Fique à vontade para explorar o código do <strong>Dryvo</strong> ou entrar em contato.
+            </p>
+          </div>
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="https://www.linkedin.com/in/kauan-gon%C3%A7alves-585370233" target="_blank" rel="noopener noreferrer">
+              LinkedIn ↗
+            </a>
+            <a class="btn btn-secondary" href="https://github.com/kauancra08" target="_blank" rel="noopener noreferrer">
+              GitHub ↗
+            </a>
+            <button class="btn btn-ghost" id="copyEmailBtn" type="button" data-email="kauang.costa@gmail.com">
+              Copiar E-mail (kauang.costa@gmail.com)
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 Kauan Gonçalves Costa • Niterói, RJ</span>
+      <span>Publicado com GitHub Pages</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
