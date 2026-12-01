@@ -1,4 +1,4 @@
-# Kauan Gonçalves Costa — Portfólio (GitHub Pages)
+# Kauan Gonçalves Costa — Portfólio 
 
 Portfólio profissional destacando o projeto full-stack **[Dryvo](https://github.com/kauancra08/Dryvo)** e outros repositórios de engenharia backend em Java / Spring Boot.
 
